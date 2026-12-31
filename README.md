@@ -10,6 +10,8 @@ Documentation: [https://deepseek-harness.github.io/deepseek-harness/](https://de
 
 # Important Patch(zenzawa)
 
+- to push without triggering pre push `git push --no-verify origin master`
+
 ## minimal mode
 
 minimal mode is enabled check `packages/bundle/web-app/presets/minimal.patch.yml`
