@@ -8,7 +8,22 @@ It is built on an **everything-is-a-plugin** architecture and powered by [Cordis
 
 Documentation: [https://deepseek-harness.github.io/deepseek-harness/](https://deepseek-harness.github.io/deepseek-harness/)
 
-# Important Patch
+# Important Patch(zenzawa)
+
+## minimal mode
+
+minimal mode is enabled check `packages/bundle/web-app/presets/minimal.patch.yml`
+
+## time-context
+
+time-context plugin is disabled in standard/agent mode check `packages/bundle/web-app/presets/standard.patch.yml`
+
+it fixes cache hit in muse glimmer 1.5
+
+there is a backup file of og config `packages/bundle/web-app/presets/standard.patch.yml.backup`
+
+
+## headroom patch
 
 for headroomToken check files `packages/bundle/web-app/cordis.patch.yml` and `packages/bundle/web-app/presets/*.patch.yml`
 
